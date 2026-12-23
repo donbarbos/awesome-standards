@@ -148,6 +148,7 @@
 - [SIPs](https://sips.synthetix.io/) - Synthetix Improvement Proposals.
 - [Fuel Specs](https://docs.fuel.network/docs/specs/) - Specifications for the Fuel protocol and the FuelVM.
 - [Filecoin Specs](https://spec.filecoin.io/) - Filecoin protocol specification.
+- [Nano Protocol Spec](https://github.com/nanocurrency/protocol) - Formal Kaitai Struct specification of the Nano (XNO) network protocol messages.
 - [CAIPs](https://github.com/ChainAgnostic/CAIPs) - Chain Agnostic Improvement Proposals.
 - [AIPs](https://governance.aptosfoundation.org/) - Aptos Improvement Proposals.
 - [HIPs](https://github.com/helium/HIP) - Helium Improvement Proposals.
